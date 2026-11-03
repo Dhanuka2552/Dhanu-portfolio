@@ -49,6 +49,11 @@ Dhanuka-portfolio/
   Multi-Agent AI Agriculture Disease Assistant with FAISS RAG helping Sri Lankan farmers diagnose crop diseases and treatment in Sinhala & English.  
   GitHub: https://github.com/Dhanuka2552/Agriculture-Disease-Assistant-new
 
+- **SL-Climate-Smart Agriculture**  
+  Bi-Seasonal Paddy Yield Forecasting System using Hybrid Predictive Data Mining, Machine Learning (Random Forest, LightGBM), and an interactive Streamlit dashboard.  
+  GitHub: https://github.com/Dhanuka2552/SL-Climate-Smart-Agriculture.git  
+  Live: https://sl-climate-smart-agriculture-kqgrrg7nxgq386cfxck34o.streamlit.app/
+
 - **Food Delivery System**  
   Online food ordering system with admin and user roles  
   GitHub: https://github.com/Dhanuka2552/food-Delivery-Items.git
