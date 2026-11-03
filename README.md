@@ -45,14 +45,18 @@ Dhanuka-portfolio/
   Scalable microservices-based backend system built with Spring Boot 3, Spring Cloud Gateway, Netflix Eureka, React 18, MongoDB, Redis, and Docker.  
   GitHub: https://github.com/Dhanuka2552/librasys-microservices
 
-- **AgriShield AI**  
-  Multi-Agent AI Agriculture Disease Assistant with FAISS RAG helping Sri Lankan farmers diagnose crop diseases and treatment in Sinhala & English.  
-  GitHub: https://github.com/Dhanuka2552/Agriculture-Disease-Assistant-new
+- **Temperature - Converter**  
+  A temperature converter web application to convert values between Celsius, Fahrenheit, and Kelvin.  
+  GitHub: https://github.com/Dhanuka2552/Temperature-converter.git
 
 - **SL-Climate-Smart Agriculture**  
   Bi-Seasonal Paddy Yield Forecasting System using Hybrid Predictive Data Mining, Machine Learning (Random Forest, LightGBM), and an interactive Streamlit dashboard.  
   GitHub: https://github.com/Dhanuka2552/SL-Climate-Smart-Agriculture.git  
   Live: https://sl-climate-smart-agriculture-kqgrrg7nxgq386cfxck34o.streamlit.app/
+
+- **AgriShield AI**  
+  Multi-Agent AI Agriculture Disease Assistant with FAISS RAG helping Sri Lankan farmers diagnose crop diseases and treatment in Sinhala & English.  
+  GitHub: https://github.com/Dhanuka2552/Agriculture-Disease-Assistant-new
 
 - **Food Delivery System**  
   Online food ordering system with admin and user roles  
